@@ -77,7 +77,7 @@ I completed the **Google Data Analytics Professional Certificate**, where I gain
 ---
 
 ## 📫 Connect With Me
-- 💼 LinkedIn: https://www.linkedin.com/in/pooja-endapally-2a6a59363/?trk=opento_sprofile_details
+- 💼 LinkedIn: https://www.linkedin.com/in/pooja-endapally-2a6a59363/
 - 📧 Email: p.endapally@gmail.com
 
 ---
